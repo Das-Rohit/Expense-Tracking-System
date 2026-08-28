@@ -1,0 +1,9 @@
+DB_HOST=localhost
+DB_PORT=3306
+DB_USER=root
+DB_PASSWORD=root
+DB_NAME=expense_tracker
+
+SECRET_KEY=your_super_secret_key_12345
+ALGORITHM=HS256
+ACCESS_TOKEN_EXPIRE_MINUTES=60

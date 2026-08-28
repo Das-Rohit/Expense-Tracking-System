@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="1c04a867-a5ec-4909-886f-5384c9a9b237" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="39" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="FlaskConsoleOptions" custom-start-script="import sys; print('Python %s on %s' % (sys.version, sys.platform)); sys.path.extend([WORKING_DIR_AND_PYTHON_PATHS])&#10;from flask.cli import ScriptInfo, NoAppException&#10;for module in [&quot;main.py&quot;, &quot;wsgi.py&quot;, &quot;app.py&quot;]:&#10;    try: locals().update(ScriptInfo(app_import_path=module, create_app=None).load_app().make_shell_context()); print(&quot;\nFlask App: %s&quot; % app.import_name); break&#10;    except NoAppException: pass">
+    <envs>
+      <env key="FLASK_APP" value="app" />
+    </envs>
+    <option name="myCustomStartScript" value="import sys; print('Python %s on %s' % (sys.version, sys.platform)); sys.path.extend([WORKING_DIR_AND_PYTHON_PATHS])&#10;from flask.cli import ScriptInfo, NoAppException&#10;for module in [&quot;main.py&quot;, &quot;wsgi.py&quot;, &quot;app.py&quot;]:&#10;    try: locals().update(ScriptInfo(app_import_path=module, create_app=None).load_app().make_shell_context()); print(&quot;\nFlask App: %s&quot; % app.import_name); break&#10;    except NoAppException: pass" />
+    <option name="myEnvs">
+      <map>
+        <entry key="FLASK_APP" value="app" />
+      </map>
+    </option>
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.485758993862277" />
+      <entry key="MS500" value="3.240787765044461" />
+      <entry key="S2" value="4.969858349827156" />
+      <entry key="S5" value="5.547171088263247" />
+      <entry key="S10" value="5.766072351455808" />
+      <entry key="S30" value="5.920281306629447" />
+      <entry key="S60" value="5.960146766785011" />
+      <entry key="M2" value="6.056336107917318" />
+      <entry key="M5" value="9.642022831752884" />
+      <entry key="M10" value="20.624403230309387" />
+      <entry key="M15" value="29.819061884254072" />
+      <entry key="M30" value="50.195523893308284" />
+      <entry key="H1" value="87.8046693564602" />
+      <entry key="H2" value="144.1548914311598" />
+      <entry key="H4" value="198.7731523812211" />
+      <entry key="D1" value="269.8429278749587" />
+      <entry key="W1" value="285.3106318432299" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="3.6354206676629577E-193" />
+      <entry key="S5" value="1.0573575452904556E-77" />
+      <entry key="S10" value="3.251703469399792E-39" />
+      <entry key="S30" value="1.4815755133388003E-13" />
+      <entry key="S60" value="3.8752507605267413E-7" />
+      <entry key="M2" value="6.716075445838163E-4" />
+      <entry key="M5" value="0.07134815822837229" />
+      <entry key="M10" value="0.3698012091936193" />
+      <entry key="M15" value="0.6743755004837536" />
+      <entry key="M30" value="1.5469465547818" />
+      <entry key="H1" value="3.1725046542529864" />
+      <entry key="H2" value="5.282990991572568" />
+      <entry key="H4" value="7.147183328851639" />
+      <entry key="D1" value="9.433219864157168" />
+      <entry key="W1" value="9.916415355243014" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.4351473494059461" />
+      <entry key="MS500" value="3.217807736005901" />
+      <entry key="S2" value="4.96061445172899" />
+      <entry key="S5" value="5.542985058807969" />
+      <entry key="S10" value="5.7638856617831" />
+      <entry key="S30" value="5.919530305365636" />
+      <entry key="S60" value="5.959768749225176" />
+      <entry key="M2" value="6.056781702256645" />
+      <entry key="M5" value="9.711971550620124" />
+      <entry key="M10" value="20.990966394699722" />
+      <entry key="M15" value="30.489617707170932" />
+      <entry key="M30" value="51.73804598502759" />
+      <entry key="H1" value="90.97209849164506" />
+      <entry key="H2" value="149.43314294222486" />
+      <entry key="H4" value="205.9168958412585" />
+      <entry key="D1" value="279.275341831034" />
+      <entry key="W1" value="295.2269248252998" />
+    </decayedShown>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3F79Gddjz0ueXU5lIpfec6Tdhiq" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.expense_tracker.executor&quot;: &quot;Run&quot;,
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/USER/expense_tracker&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\USER\AppData\Roaming\JetBrains\PyCharm2026.1\extensions\expense_tracker\mysql" />
+      <recent name="C:\Users\USER\PythonProjects\backend\app" />
+      <recent name="C:\Users\USER\PythonProjects\backend" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="main" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="expense_tracker" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/main.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-c59985aa861c-c2ffad84badb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.24374.152" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="1c04a867-a5ec-4909-886f-5384c9a9b237" name="Changes" comment="" />
+      <created>1781415146001</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1781415146001</updated>
+      <workItem from="1781415147338" duration="559000" />
+      <workItem from="1781417137958" duration="2120000" />
+      <workItem from="1781420752313" duration="40000" />
+      <workItem from="1781702516294" duration="5819000" />
+      <workItem from="1781709352315" duration="1782000" />
+      <workItem from="1781711234274" duration="2307000" />
+      <workItem from="1781714773269" duration="5343000" />
+      <workItem from="1781720202398" duration="659000" />
+      <workItem from="1781720922990" duration="1285000" />
+      <workItem from="1781756608316" duration="9557000" />
+      <workItem from="1781774163050" duration="623000" />
+      <workItem from="1782277080271" duration="234000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/PythonProjects$expense_tracker.coverage" NAME="expense_tracker Coverage Results" MODIFIED="1781418836811" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PythonProjects$main.coverage" NAME="main Coverage Results" MODIFIED="1781418566409" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+  </component>
+</project>
